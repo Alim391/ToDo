@@ -4,7 +4,7 @@ I made it for myself to practice working with classes and files, and also so I c
 
 ## Features:
 
-**Adding tasks** — you can throw in tasks in batches, and when finished, simply type `stop` to return to the menu.
+**Adding tasks** — you can throw in tasks in batches, and when finished, simply type `стоп` to return to the menu.
 **Viewing** — displays all current tasks with proper numbering and capitalized letters.
 **Keyword deletion** — you type in a word, and the program automatically finds and clears out the matching line (case-insensitive).
 **Foolproofing** — if you type a letter instead of a number in the menu, the program won't crash with an error, it will just ask you to re-enter.
@@ -18,7 +18,7 @@ No third-party libraries need to be installed — everything works on pure Pytho
 3. Run it with the command:
 
 ```bash
-python main.py
+python todo.py
 
 ```
 
